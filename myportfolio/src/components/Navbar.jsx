@@ -48,7 +48,7 @@ const Navbar = () => {
           <a href="https://www.linkedin.com/in/ankur-kumar-833026284/" target="_blank" rel="noopener noreferrer">
             <img className="socialIcon" src={linkedinLogo} alt="LinkedIn" />
           </a>
-          <a href="https://leetcode.com/u/qDCkfvJavE/" target="_blank" rel="noopener noreferrer">
+          <a href="https://leetcode.com/u/Ankur160305/" target="_blank" rel="noopener noreferrer">
             <img className="socialIcon" src={leetcodeLogo} alt="LeetCode" />
           </a>
         </div>
